@@ -1,0 +1,23 @@
+[package]
+name = "league-overlay"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Simple dependencies that work without complex build tools
+tokio = { version = "1.0", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+toml = "0.8"
+chrono = "0.4"
+anyhow = "1.0"
+log = "0.4"
+env_logger = "0.10"
+dirs = "5.0"
+
+# Simple HTTP client for API calls
+reqwest = { version = "0.11", features = ["json"] }
+
+# Simple GUI
+eframe = "0.22"
+egui = "0.22"
